@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nombre": "Camiseta deportiva.",
+        "descripcion": "Camiseta cómoda y transpirable",
+        "precio": 25,
+        "imagen": "img\/camiseta-deportiva-hombre-150x150.webp"
+    },
+    {
+        "id": 2,
+        "nombre": "Zapatillas running",
+        "descripcion": "Ideales para correr largas distancias",
+        "precio": 60,
+        "imagen": "img\/493659-150-150.webp"
+    },
+    {
+        "id": 3,
+        "nombre": "Gorra roja",
+        "descripcion": "Gorra ajustable con visera curva",
+        "precio": 15,
+        "imagen": "img\/Botella-termica-LITER-2.webp"
+    }
+]
